@@ -4,7 +4,7 @@ export default function App(){return (<div style={{background:'#08111f',color:'w
 
 <p>Starter dashboard skeleton recreated from screenshot.</p>
 
-<p>Живко, твой ред е сега.</p>
+<p>Живко, твой ред е сега!!!</p>
 
 
 
